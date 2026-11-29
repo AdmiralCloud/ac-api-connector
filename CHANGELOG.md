@@ -1,3 +1,12 @@
+## [1.0.36](https://github.com/admiralcloud/ac-api-connector/compare/v1.0.35..v1.0.36) (2026-11-29 14:23:26)
+
+
+### Chores
+
+
+* **App:** Updated packages | MP | [aba0b60e0f8824209164ff8cd89530714377029f](https://github.com/admiralcloud/ac-api-connector/commit/aba0b60e0f8824209164ff8cd89530714377029f)    
+Updated packages  
+Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
 ## [1.0.35](https://github.com/admiralcloud/ac-api-connector/compare/v1.0.34..v1.0.35) (2026-10-16 15:28:23)
 
 
