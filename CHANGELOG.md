@@ -1,3 +1,18 @@
+## [1.0.37](https://github.com/admiralcloud/ac-api-connector/compare/v1.0.36..v1.0.37) (2026-11-29 15:14:10)
+
+
+### Chores
+
+
+* **App:** Updated packages | MP | [60bee4ba0605d43a1923b3e3ae0862e2985c0ba1](https://github.com/admiralcloud/ac-api-connector/commit/60bee4ba0605d43a1923b3e3ae0862e2985c0ba1)    
+Updated packages  
+Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
+### Chores
+
+
+* **App:** Removed test exit code fallback | MP | [0f19ab08c24b54cc826737d46af6e7093a316c0d](https://github.com/admiralcloud/ac-api-connector/commit/0f19ab08c24b54cc826737d46af6e7093a316c0d)    
+Removed the || : fallback from the test script so failing tests make yarn test fail.  
+Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
 ## [1.0.36](https://github.com/admiralcloud/ac-api-connector/compare/v1.0.35..v1.0.36) (2026-11-29 14:23:26)
 
 
