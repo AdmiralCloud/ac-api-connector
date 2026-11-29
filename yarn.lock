@@ -330,13 +330,13 @@ ac-semantic-release@^1.0.5:
     inquirer "^12.11.1"
     lodash.merge "^4.6.2"
 
-ac-signature@^5.0.14:
-  version "5.0.14"
-  resolved "https://registry.yarnpkg.com/ac-signature/-/ac-signature-5.0.14.tgz#5a5eacdcdced188d7b791f564f7b5d9a93f33d6d"
-  integrity sha512-Ik0+EX5qHXTCDRDtmBoHbDp+DLXXu7/XD/U9yUQgL5KBcSiNk7Nwgnfl6m0PZqT5ZsS75iC9ooOVYS9aKhYxOw==
+ac-signature@^5.0.15:
+  version "5.0.15"
+  resolved "https://registry.yarnpkg.com/ac-signature/-/ac-signature-5.0.15.tgz#90f8624581bec5fdb6d0a881ca2b609ae82deeac"
+  integrity sha512-5iJqHz0sBPtZO/csTt6kRqKVfR1Kjf71UKlGrAf4DKybOERv/coQQ2XQQRq5vDGQauh2vepnpzyR1AbFzdADNQ==
   dependencies:
     lodash "^4.18.1"
-    superagent "^10.4.1"
+    superagent "^10.4.2"
 
 acorn-jsx@^5.3.2:
   version "5.3.2"
@@ -1438,7 +1438,7 @@ strip-json-comments@^5.0.3:
   resolved "https://registry.yarnpkg.com/strip-json-comments/-/strip-json-comments-5.0.3.tgz#b7304249dd402ee67fd518ada993ab3593458bcf"
   integrity sha512-1tB5mhVo7U+ETBKNf92xT4hrQa3pm0MZ0PQvuDnWgAAGHDsfp4lPSpiS6psrSiet87wyGPh9ft6wmhOMQ0hDiw==
 
-superagent@^10.4.1:
+superagent@^10.4.2:
   version "10.4.2"
   resolved "https://registry.yarnpkg.com/superagent/-/superagent-10.4.2.tgz#4c3a8d69186405d620d65db52d779e7a5e938982"
   integrity sha512-u+PFV+VKiAKKzJqnCvveNya3N+pR/8jUZs/ek6jRfE41fpSCNdFY61L7NYmSgB6I9TTFM50ywoPXRKgw2k3wKw==
