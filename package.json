@@ -21,7 +21,7 @@
     "mocha": "^12.0.3"
   },
   "scripts": {
-    "test": "./node_modules/.bin/mocha --slow 1000 --colors ./test.js || :",
+    "test": "./node_modules/.bin/mocha --slow 1000 --colors ./test.js",
     "coverage": "./node_modules/c8/bin/c8.js yarn test"
   },
   "resolutions": {
